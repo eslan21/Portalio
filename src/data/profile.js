@@ -19,7 +19,7 @@ const localizedProfile = {
     location: 'Madrid, España',
     stats: [
       { label: 'Disponibilidad', value: 'Inmediata' },
-      { label: 'Idiomas', value: 'Español, Inglés (B1)' }
+      { label: 'Idiomas', value: 'Español, Inglés (B2)' }
     ]
   },
   en: {
@@ -31,7 +31,7 @@ const localizedProfile = {
     location: 'Madrid, Spain',
     stats: [
       { label: 'Availability', value: 'Immediate' },
-      { label: 'Languages', value: 'Spanish, English (B1)' }
+      { label: 'Languages', value: 'Spanish, English (B2)' }
     ]
   }
 };

@@ -95,9 +95,6 @@ export const translations = {
       messagePlaceholder: 'Cuéntame sobre tu proyecto...',
       sendButton: 'Enviar Mensaje',
       sending: 'Enviando...'
-    },
-    footer: {
-      rights: 'Todos los derechos reservados. Construido con pasión y código limpio.'
     }
   },
   en: {
@@ -155,9 +152,6 @@ export const translations = {
       messagePlaceholder: 'Tell me about your project...',
       sendButton: 'Send Message',
       sending: 'Sending...'
-    },
-    footer: {
-      rights: 'All rights reserved. Built with passion and clean code.'
     }
   }
 };

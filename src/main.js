@@ -5,7 +5,6 @@ import { About } from './components/About.js';
 import { Skills, initSkills } from './components/Skills.js';
 import { Projects, initProjects } from './components/Projects.js';
 import { Contact, initContact } from './components/Contact.js';
-import { Footer } from './components/Footer.js';
 import { getLanguage, getTranslations, onLanguageChange } from './i18n/index.js';
 
 let cleanupCallbacks = [];
@@ -67,7 +66,6 @@ function renderApp() {
       ${Projects(lang)}
       ${Contact(lang)}
     </main>
-    ${Footer(lang)}
   `;
   hasRenderedOnce = true;
 
