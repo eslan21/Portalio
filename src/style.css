@@ -32,3 +32,80 @@
     transform: translateY(-8px);
     box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 }
+
+/* Interactive Skills Section */
+@keyframes skillPanelReveal {
+    from {
+        opacity: 0;
+        transform: translateX(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes skillCardStagger {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.skill-panel-enter {
+    animation: skillPanelReveal 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.skill-card-enter {
+    opacity: 0;
+    animation: skillCardStagger 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.skills-active-indicator {
+    transition:
+        transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.35s ease;
+    will-change: transform, height;
+}
+
+.skills-stage-spotlight {
+    background: radial-gradient(
+        420px circle at var(--spot-x, 85%) var(--spot-y, 15%),
+        var(--spot-color, rgba(59, 130, 246, 0.12)),
+        transparent 70%
+    );
+    transition: opacity 0.35s ease;
+}
+
+.skill-tech-card {
+    transition:
+        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.25s ease,
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.skill-tech-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 24px -8px rgb(15 23 42 / 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-panel-enter,
+    .skill-card-enter {
+        animation: none;
+        opacity: 1;
+    }
+
+    .skills-active-indicator,
+    .skill-tech-card {
+        transition: none;
+    }
+}

@@ -1,6 +1,10 @@
-import { profileData } from '../data/profile.js';
+import { getProfileData } from '../data/profile.js';
+import { getTranslations } from '../i18n/index.js';
 
-export function Contact() {
+export function Contact(lang = 'es') {
+  const profileData = getProfileData(lang);
+  const t = getTranslations(lang);
+
   return `
     <section class="py-24 bg-brand-surface" id="contact">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -9,9 +13,9 @@ export function Contact() {
             <!-- Contact Info Sidebar -->
             <div class="lg:col-span-2 bg-brand-navy p-10 lg:p-16 text-white flex flex-col justify-between">
               <div>
-                <h2 class="text-4xl font-display font-bold mb-6">Let's build something great.</h2>
+                <h2 class="text-4xl font-display font-bold mb-6">${t.contact.heading}</h2>
                 <p class="text-slate-300 mb-10 leading-relaxed">
-                  I'm currently accepting new projects and consulting engagements. Reach out today.
+                  ${t.contact.subtitle}
                 </p>
                 <div class="space-y-6">
                   <div class="flex items-center gap-4">
@@ -63,24 +67,24 @@ export function Contact() {
               <form action="${profileData.formAction}" class="space-y-6" id="contact-form" method="POST">
                 <div class="grid md:grid-cols-2 gap-6">
                   <div>
-                    <label class="block text-sm font-semibold text-slate-700 mb-2" for="name">Name</label>
-                    <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="name" name="name" required="" type="text" placeholder="Your name"/>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2" for="name">${t.contact.nameLabel}</label>
+                    <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="name" name="name" required="" type="text" placeholder="${t.contact.namePlaceholder}"/>
                   </div>
                   <div>
-                    <label class="block text-sm font-semibold text-slate-700 mb-2" for="email">Email</label>
-                    <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="email" name="email" required="" type="email" placeholder="you@example.com"/>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2" for="email">${t.contact.emailLabel}</label>
+                    <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="email" name="email" required="" type="email" placeholder="${t.contact.emailPlaceholder}"/>
                   </div>
                 </div>
                 <div>
-                  <label class="block text-sm font-semibold text-slate-700 mb-2" for="subject">Subject</label>
-                  <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="subject" name="subject" type="text" placeholder="Project inquiry"/>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2" for="subject">${t.contact.subjectLabel}</label>
+                  <input class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none" id="subject" name="subject" type="text" placeholder="${t.contact.subjectPlaceholder}"/>
                 </div>
                 <div>
-                  <label class="block text-sm font-semibold text-slate-700 mb-2" for="message">Message</label>
-                  <textarea class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none resize-y" id="message" name="message" required="" rows="5" placeholder="Tell me about your project..."></textarea>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2" for="message">${t.contact.messageLabel}</label>
+                  <textarea class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent transition-all outline-none resize-y" id="message" name="message" required="" rows="5" placeholder="${t.contact.messagePlaceholder}"></textarea>
                 </div>
                 <button id="submit-btn" class="w-full py-4 bg-brand-accent text-white font-bold rounded-xl hover:bg-blue-600 transition-all shadow-lg shadow-blue-500/20 flex items-center justify-center gap-2 cursor-pointer" type="submit">
-                  <span>Send Message</span>
+                  <span>${t.contact.sendButton}</span>
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
@@ -94,9 +98,10 @@ export function Contact() {
   `;
 }
 
-export function initContact() {
+export function initContact(lang = 'es') {
   const form = document.getElementById('contact-form');
   const submitBtn = document.getElementById('submit-btn');
+  const t = getTranslations(lang);
 
   if (form && submitBtn) {
     form.addEventListener('submit', () => {
@@ -107,7 +112,7 @@ export function initContact() {
           <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
           <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
         </svg>
-        Sending...
+        ${t.contact.sending}
       `;
     });
   }

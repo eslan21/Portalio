@@ -1,6 +1,9 @@
-import { profileData } from '../data/profile.js';
+import { getProfileData } from '../data/profile.js';
+import { getTranslations } from '../i18n/index.js';
 
-export function Footer() {
+export function Footer(lang = 'es') {
+  const profileData = getProfileData(lang);
+  const t = getTranslations(lang);
   const currentYear = new Date().getFullYear();
 
   return `
@@ -10,7 +13,7 @@ export function Footer() {
           ${profileData.initials}
         </a>
         <p class="text-slate-500 text-sm">
-          &copy; ${currentYear} ${profileData.name}. All rights reserved. Built with passion and clean code.
+          &copy; ${currentYear} ${profileData.name}. ${t.footer.rights}
         </p>
       </div>
     </footer>
