@@ -36,37 +36,5 @@ export const projectsData = [
     ],
     link: "https://github.com/eslan21/GymManager"
   },
-  {
-    id: "omnicommerce",
-    title: "OmniCommerce Dashboard",
-    description: "A unified multi-store management platform handling $1M+ in monthly transactions.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA98Ow41wJiiZZu8UCmKk1Tm6SUBHf9QMfftrMLWQA9Xd5ZvolIBSHliyarnok5F89OXAj9XYOkAJstt-uS2syRa3WNU8OfnY9Su-yp_o05TXEuQ1bmvvTfX1pwYNwwnQ_gKpBou7b22abGNEuUYKz7so1fMI_Ixg7HNpasucNeRlITkK360NOucXvTeKIq3N2OocYDfvIftzMLRzsi9HkCjQ4qnz1VteUziYXuhqrVM3-bD-flNLRLrujmH88Xldmn4JEAuEBf113v",
-    tags: [
-      { name: "React", bg: "bg-blue-100", text: "text-blue-700" },
-      { name: "Stripe", bg: "bg-slate-100", text: "text-slate-700" }
-    ],
-    link: "#"
-  },
-  {
-    id: "velvet-ai",
-    title: "Velvet AI Landing Page",
-    description: "High-conversion landing page for an AI copywriting tool with smooth scrolling animations.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCNBnbFhksl56O60E4pnCtO8qBK7LW4DuuFn0ADZAkFh-58J0e4sV1Wref-P2d1zYY_d8RpBS9j5eTUZNMAUKiNYJmMCrXg9tip2Iykhy7DhjR0KKBTICtA4GecrAdvWfHtCiBQcUyen_K7icDeizhLF1QuchXHCpAhz_BNc-RISXpAXTZhIIqEaTcYUykA8c1hAP7R5K-CcIDSXbwmbFQoXbCzDUCxhP640ktkvnZVckpBZJtGpDqAl3nGUxv_ZsGCM_70wO2dnW1V",
-    tags: [
-      { name: "Next.js", bg: "bg-purple-100", text: "text-purple-700" },
-      { name: "Framer Motion", bg: "bg-pink-100", text: "text-pink-700" }
-    ],
-    link: "#"
-  },
-  {
-    id: "zenflow",
-    title: "ZenFlow Fitness",
-    description: "Mobile application for yoga tracking and personalized wellness routines.",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDqEiQqqn02iZy2oJRusqlasCtnWP3Jd89QjJTQLu0bUDlIpJERg5d6wkTZoo4tiNXIN-GLSmnxU-A57-7i3g9WVhgb6IcHR1VxoPeXQw4R9pxkuFBlzpYKr2H7Yr_vSXPp6qy_Z_tB5j6krzWGcZay0lZof984mb7a24OMpbwUczoIXXouElYoWyjrvysdxzf4dCuo5R0rwOx4hABJJ5G_3CSIb01VVFE6mQNtP0EekKegCDB3DekdN_1zdiUIszv5r2fDlfs9hB8j",
-    tags: [
-      { name: "Flutter", bg: "bg-green-100", text: "text-green-700" },
-      { name: "Firebase", bg: "bg-orange-100", text: "text-orange-700" }
-    ],
-    link: "#"
-  }
+ 
 ];
